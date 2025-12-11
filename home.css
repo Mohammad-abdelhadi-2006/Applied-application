@@ -3,4 +3,72 @@ body {
     background-color: #041b15;   
     color: #e6e6e6;
     margin: 0;
+    direction: rtl;
+}
+#d1 {
+    margin-top: 50px;
+    padding: 10px 10px;
+    /* خاصية تغير اللون وهيك كتبت ب مكان ثاني اني تعلمتها  */
+    background: linear-gradient(to bottom, #1d9c5b, #064733);
+    border-radius: 0 0 30px 30px;
+    box-shadow: 0 4px 18px rgba(63, 93, 226, 0.45);
+    color: #e6e6e6;
+    font-family: "Tahoma", Arial, sans-serif;
+    /* display: flex; */
+    gap: 25px;
+}
+
+#d1 h2 {
+    background: rgba(19, 19, 19, 0.35);
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+    padding: 30px 30px;
+    border-radius: 20px;
+    width: 300px;
+    text-align: right;
+    font-size: 25px;
+    font-weight: bold;
+}
+#d1 p {
+    margin-top: 5px;
+    /* هاي بتستعمل عشان المسافة بين الاسطر */
+    line-height: 1.8;
+    text-align: right;
+}
+
+#d2 {
+    margin-top: 50px;
+    padding: 20px;
+    background: linear-gradient(to bottom, #1d9c5b, #064733);
+    border-radius: 20px;
+    box-shadow: 0 4px 18px rgba(63, 93, 226, 0.45);
+    color: #e6e6e6;
+    font-family: "Tahoma", Arial, sans-serif;
+    text-align: center;
+}
+
+#d2 h3 {
+    background: rgba(19, 19, 19, 0.35);
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+    border-radius: 20px;
+    width: 80%;
+    margin: auto;
+    padding:30px;
+    font-size: 25px;
+    text-align: center;
+}
+
+#d2 ul {
+    /* بخلي النقاط بالوسط */
+    justify-content: center;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px 20px;
+    padding: 0;
+    list-style: none;
+}
+
+#d2 ul li {
+    white-space: nowrap;
 }
