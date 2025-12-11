@@ -72,6 +72,10 @@ nav button {
     border-radius: 20px;
     cursor: pointer;
     font-size: 13px;
+    position: absolute;
+    right: 20px;
+    top: 50%;
+    transform: translateY(-50%);
 }
 
 nav button:hover {
