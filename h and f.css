@@ -12,16 +12,20 @@ header {
     border-radius: 0 0 30px 30px;
          /*هون كيف اعمل ظل  */
     box-shadow: 0 4px 18px rgba(13, 255, 0, 0.45);
+    color: #e6e6e6;
+     font-family: "Tahoma", Arial, sans-serif;
 }
 
 /*العنوان */
 header h1 {
     margin: 10px 0 5px;
     color: #ffffff;
+     font-family: "Tahoma", Arial, sans-serif;
 }
 
 header p {
     margin: 3px 0;
+     font-family: "Tahoma", Arial, sans-serif;
 }
 
 /* navbar*/
@@ -39,6 +43,8 @@ nav {
     align-items: center;
     justify-content: center;
     gap: 30px;
+    font-family: "Tahoma", Arial, sans-serif;
+
 }
 
 /* الروابط */
@@ -77,6 +83,7 @@ nav button:hover {
     background: #1ccb7b;
 }
 footer {
+    font-family: "Tahoma", Arial, sans-serif;
     background: #0b2e22;     
     color: #e6e6e6;
     text-align: center;
