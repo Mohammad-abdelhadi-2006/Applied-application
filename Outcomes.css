@@ -1,7 +1,7 @@
 body {
     background-color: #041b15;
     color: #e6e6e6;
- direction: rtl;
+    direction: rtl;
     font-family: Arial, sans-serif;
 }
 
@@ -11,8 +11,9 @@ table {
     border-collapse: collapse;
     background-color: #0f4d2d;
     color: #e6e6e6;
-    border-radius:12px;
-    
+    border-radius: 40px;
+
+
 
 }
 
@@ -22,6 +23,7 @@ td {
     padding: 10px;
     text-align: right;
     line-height: 1.8;
+
 }
 
 caption {
@@ -40,6 +42,7 @@ tr :hover {
     background-color: #064733;
     cursor: pointer;
 }
+
 ul {
-   list-style: none;
+    list-style: none;
 }
