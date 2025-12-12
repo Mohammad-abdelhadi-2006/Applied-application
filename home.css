@@ -72,3 +72,17 @@ body {
 #d2 ul li {
     white-space: nowrap;
 }
+a {
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 6px 14px;
+    border-radius: 20px;
+    font-size: 14px;
+
+}
+a:hover {
+    background: rgba(255, 255, 255, 0.18);
+    /* هون نعمل ظل  كمان */
+    box-shadow: 0 4px 18px rgba(13, 255, 0, 0.45);
+}

@@ -1,6 +1,7 @@
 
 /* header */
 header {
+    direction: rtl;
     text-align: center;
     padding: 25px 0 60px;
     /* تعلمت طريقة عمل تدرج بالالوان */
@@ -30,6 +31,7 @@ header p {
 
 /* navbar*/
 nav {
+    /* كيف نعمل blur */
     background: rgba(0, 0, 0, 0.45);     
     backdrop-filter: blur(8px);          
     -webkit-backdrop-filter: blur(8px);
