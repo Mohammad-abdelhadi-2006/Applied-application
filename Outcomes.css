@@ -6,9 +6,9 @@ body {
 }
 
 table {
-    width: 95%;
+    width: 90%;
     margin: 20px auto;
-    border-collapse:separate;
+    border-collapse: separate;
     background-color: #0f2f28;
     color: #e6e6e6;
     font-size: 20px;
@@ -22,14 +22,13 @@ table {
 
 th,
 td {
-    
-        background-color: #0f2f28;
-    padding: 10px;
+
+    background-color: #0f2f28;
     text-align: right;
-    line-height: 1.8;
-border-radius: 40px;
-vertical-align: top;
-padding: 18px 20px;
+    line-height: 1;
+    border-radius: 40px;
+    vertical-align: center;
+    padding: 20px 20px;
 
 }
 
@@ -41,7 +40,7 @@ caption {
 }
 
 th {
-    background-color:#0f2f28;
+    background-color: #0f2f28;
     text-align: center;
 }
 
@@ -52,4 +51,8 @@ tr :hover {
 
 ul {
     list-style: none;
+}
+ul :hover{
+    color: yellow;
+   
 }
