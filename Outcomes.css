@@ -1,7 +1,8 @@
 body {
     background-color: #041b15;
     color: #e6e6e6;
-
+ direction: rtl;
+    font-family: Arial, sans-serif;
 }
 
 table {
