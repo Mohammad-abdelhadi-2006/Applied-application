@@ -6,23 +6,30 @@ body {
 }
 
 table {
-    width: 80%;
+    width: 95%;
     margin: 20px auto;
-    border-collapse: collapse;
-    background-color: #0f4d2d;
+    border-collapse:separate;
+    background-color: #0f2f28;
     color: #e6e6e6;
-    border-radius: 40px;
+    font-size: 20px;
+    box-shadow: 0 4px 18px rgba(13, 255, 0, 0.45);
 
 
 
 }
 
+
+
 th,
 td {
-    border: 1px solid #e6e6e6;
+    
+        background-color: #0f2f28;
     padding: 10px;
     text-align: right;
     line-height: 1.8;
+border-radius: 40px;
+vertical-align: top;
+padding: 18px 20px;
 
 }
 
@@ -34,7 +41,7 @@ caption {
 }
 
 th {
-    background-color: #0a3a20;
+    background-color:#0f2f28;
     text-align: center;
 }
 
