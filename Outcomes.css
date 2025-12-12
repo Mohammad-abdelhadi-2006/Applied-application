@@ -1,9 +1,7 @@
 body {
     background-color: #041b15;
     color: #e6e6e6;
-font-family: "Tahoma", Arial, sans-serif;
-    margin: 0;
-    direction: rtl;
+
 }
 
 table {
@@ -13,20 +11,25 @@ table {
     background-color: #0f4d2d;
     color: #e6e6e6;
 }
-th, td {
+
+th,
+td {
     border: 1px solid #e6e6e6;
     padding: 10px;
     text-align: left;
 }
+
 caption {
     font-size: 1.5em;
     margin-bottom: 10px;
     font-weight: bold;
 }
+
 th {
     background-color: #0a3a20;
     text-align: center;
 }
+
 tr :hover {
     background-color: #064733;
     cursor: pointer;
