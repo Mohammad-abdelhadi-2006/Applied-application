@@ -40,3 +40,14 @@ img {
     border-radius: 12px;
     margin-bottom: 10px;
 }
+
+section a {
+    margin-top: 10px;
+    color: rgb(220, 181, 25);
+    text-decoration: none;
+    font-size: 14px;
+}
+
+section a:hover {
+    text-decoration: underline;
+}
