@@ -13,8 +13,7 @@ section {
     display: grid;
     /*  هون لتكرار الاعمدة تلقائي  ويعبي الطروت حسب عرض الصفحة وانه ما يتمدد وما يتقلص */
     grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
-    gap: 25px;
-    padding: 40px;
+    gap: 20px;
 }
 
 section div {
