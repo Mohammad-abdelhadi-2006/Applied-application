@@ -54,6 +54,6 @@ ul {
     list-style: none;
 }
 ul :hover{
-    color: yellow;
+    color: rgb(0, 225, 255);
    
 }
