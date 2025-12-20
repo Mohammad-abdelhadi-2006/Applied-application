@@ -18,8 +18,6 @@ section {
 
 section div {
     background: #003631;
-    backdrop-filter: blur(8px);
-    -webkit-backdrop-filter: blur(8px);
     border-radius: 20px;
     padding: 20px;
     color: #fff;
