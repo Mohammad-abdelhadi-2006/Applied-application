@@ -1,19 +1,21 @@
 body {
-    background-color: #041b15;
-    color: #e6e6e6;
+    background-color: #003631;
+    color: #FFEDA8;
     direction: rtl;
     font-family: Arial, sans-serif;
     margin: 0;
 }
 
+
 table {
     width: 90%;
     margin: 20px auto;
     border-collapse: separate;
-    background-color: #0f2f28;
-    color: #e6e6e6;
+    background-color: #063A3A;
+
+
     font-size: 20px;
-    box-shadow: 0 4px 18px rgba(13, 255, 0, 0.45);
+    box-shadow: 0 4px 18px #FFEDA8;
     border-radius: 45px;
 
 
@@ -24,7 +26,6 @@ table {
 th,
 td {
 
-    background-color: #0f2f28;
     text-align: right;
     line-height: 1;
     border-radius: 40px;
@@ -41,19 +42,16 @@ caption {
 }
 
 th {
-    background-color: #0f2f28;
+
     text-align: center;
 }
 
 tr :hover {
-    background-color: #064733;
+    background-color: #074646;
+
     cursor: pointer;
 }
 
 ul {
     list-style: none;
-}
-ul :hover{
-    color: yellow;
-   
 }

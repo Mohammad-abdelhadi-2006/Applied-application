@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <title>Applied-Application-Login</title>
+    <link rel="stylesheet" href="login.css">
+</head>
+<body>
+    <form>
+    <h2>تسجيل الدخول</h2>
+        <label>اسم المستخدم</label><br>
+    <input type="text" placeholder="Mohammad" id="name" required><br>
+        <label>الرقم الجامعي</label><br>
+    <input type="password" placeholder="22410380000" id="Id" required><br>
+
+    <button type="button" onclick="Home()">دخول</button>
+</form>
+<div id="img">
+    <img src="Green Blue Bold Online Course Instagram Post (5).png" alt="صورة معبرة عن التخصص">
+</div>
+<script>
+function Home() {
+    const username = document.getElementById("name").value.trim();
+    const studentId = document.getElementById("Id").value.trim();
+
+    if (!username || !studentId) {
+        alert("عبي كلشي ولا شكلك مش ناوي تدرس!!");
+        return;
+    }
+
+    window.location.assign("home.html");
+}
+</script>
+</body>
+</html>

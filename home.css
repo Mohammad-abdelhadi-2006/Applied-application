@@ -1,93 +1,94 @@
-body {
-    font-family: "Tahoma", Arial, sans-serif;
-    background-color: #041b15;   
-    color: #e6e6e6;
-    margin: 0;
-    direction: rtl;
+body{
+  margin: 0;
+  font-family: Tahoma, Arial, sans-serif;
+  direction: rtl;
+  background: #003631;
+  color: #FFEDA8;
 }
-#d1 {
-    margin-top: 50px;
-    padding: 10px 10px;
-    /* خاصية تغير اللون وهيك كتبت ب مكان ثاني اني تعلمتها  */
-    background: linear-gradient(to bottom, #1d9c5b, #064733);
-    border-radius: 0 0 30px 30px;
-    box-shadow: 0 4px 18px rgba(63, 93, 226, 0.45);
-    color: #e6e6e6;
-    font-family: "Tahoma", Arial, sans-serif;
+
+main, section{
+  width: 85%;
+  margin: 0 auto;
+}
+
+main{
+  padding: 40px 0 20px;
+}
+
+main section{
+  background: rgba(255,255,255,.05);
+  border: 2px solid rgba(255, 255, 255, 0.1);
+  border-radius: 18px;
+  padding: 22px;
+}
+
+main h1{
+  margin: 10px 0;
+  font-size: 38px;
+  /* المسافة بين الاسطر */
+  line-height: 1.5;
+}
+
+main p{
+  color: rgba(230,230,230,.75);
+  line-height: 1.9;
+}
+
+
+
+hr{
+  border: 1px solid rgba(255,255,255,.10);
+  margin: 25px auto;
+  width: 90%;
+}
+
+section h2{
+  margin: 0 0 10px;
+  font-size: 26px;
+}
+
+section p{
+  margin: 0 0 20px;
+  color: rgba(230,230,230,.70);
+}
+
+section div{
+  background: rgba(255,255,255,.05);
+  border: 1px solid rgba(255,255,255,.10);
+  border-radius: 18px;
+  padding: 18px;
+  margin-bottom: 16px;
+  /* سرعة الحركة */
+  transition: .50s;
+}
+
+section div:hover{
+    /* شكل الحركة */
+  transform: translateY(-4px);
+  background: rgba(0, 0, 0, 0.07);
+}
+
+section div h3{
+  margin: 0 0 8px;
+  font-size: 18px;
+}
+
+section div p{
+  margin: 0 0 12px;
+  color: rgba(230,230,230,.75);
+  font-size: 14px;
+}
+
+section div a{
+  color: #4f8cff;
+  text-decoration: none;
+  padding-bottom: 4px;
+  border-bottom: 2px solid transparent;
+ transition: color .50s ease, border-color .50s ease;
 
 }
 
-#d1 h2 {
-    background: rgba(19, 19, 19, 0.35);
-    backdrop-filter: blur(8px);
-    -webkit-backdrop-filter: blur(8px);
-    padding: 30px 10px;
-    border-radius: 20px;
-    width: 300px;
-    text-align: right;
-    font-size: 25px;
-    font-weight: bold;
-}
-/* عشان ترتيب العناوين الي بال كارد الثاني تحت الهيدر */
-#title{
-     display: flex;
-    gap: 40px;
-    justify-content: center;
-}
-#d1 p {
-    margin-top: 5px;
-    /* هاي بتستعمل عشان المسافة بين الاسطر */
-    line-height: 1.8;
-    text-align: right;
-}
-
-#d2 {
-    margin-top: 50px;
-    padding: 20px;
-    background: linear-gradient(to bottom, #1d9c5b, #064733);
-    border-radius: 20px;
-    box-shadow: 0 4px 18px rgba(63, 93, 226, 0.45);
-    color: #e6e6e6;
-    font-family: "Tahoma", Arial, sans-serif;
-    text-align: center;
-}
-
-#d2 h3 {
-    background: rgba(19, 19, 19, 0.35);
-    backdrop-filter: blur(8px);
-    -webkit-backdrop-filter: blur(8px);
-    border-radius: 20px;
-    width: 80%;
-    margin: auto;
-    padding:30px;
-    font-size: 25px;
-    text-align: center;
-}
-
-#d2 ul {
-    /* بخلي النقاط بالوسط */
-    justify-content: center;
-    display: flex;
-    flex-wrap: wrap;
-    gap: 10px 20px;
-    padding: 0;
-    list-style: none;
-}
-
-#d2 ul li {
-    white-space: nowrap;
-}
-a {
-    color: #ffffff;
-    text-decoration: none;
-    font-weight: bold;
-    padding: 6px 14px;
-    border-radius: 20px;
-    font-size: 14px;
-
-}
-a:hover {
-    background: rgba(255, 255, 255, 0.18);
-    /* هون نعمل ظل  كمان */
-    box-shadow: 0 4px 18px rgba(13, 255, 0, 0.45);
+section div a:hover{
+  border-bottom-color: #4f8cff;
+  color: #FFEDA8;
 }
