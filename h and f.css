@@ -40,16 +40,17 @@ header a:hover{
   border-bottom-color: #4f8cff;
 }
 footer {
+    display:grid;
     font-family: "Tahoma", Arial, sans-serif;
     background: #003631;     
     color: #FFEDA8;
     text-align: center;
-    padding: 30px 0;
+    padding: 40px 60px;
     font-size: 15px;
     margin-top: 50px;
-    border-top: 3px solid #1ccb7b;
+    border-top: 1px solid #1ccb7b;
      /* هون نعمل ظل  كمان */
-    box-shadow: 0 4px 18px rgba(13, 255, 0, 0.45);
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.45);
 
 
 }
