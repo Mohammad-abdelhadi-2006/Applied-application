@@ -26,6 +26,11 @@ section div {
     box-shadow: 0 4px 18px #FFEDA8;
     text-align: center;
     margin: 20px;
+    transition: 1s;
+}
+  section div:hover{
+    transform: translateY(-20px);
+    background: rgba(0, 0, 0, 0.353);
 }
 
 h2 {
@@ -51,7 +56,7 @@ img {
 
 section a {
     margin-top: 10px;
-    color: rgb(220, 181, 25);
+    color: #4f8cff;
     text-decoration: none;
     font-size: 14px;
 }
