@@ -1,4 +1,3 @@
-
 body {
    font-family: "Tahoma", Arial, sans-serif;
    background-color: #003631;
@@ -9,53 +8,63 @@ body {
 section {
    text-align: center;
    direction: rtl;
-   display:grid;
+   display: grid;
    grid-template-columns: repeat(auto-fit, minmax(500px, 1fr));
    gap: 20px;
-  margin: 0 auto;
+   margin: 0 auto;
 }
 
-h2{
-   text-align:center;
-   margin-top:30px;
+h2 {
+   text-align: center;
+   margin-top: 30px;
 }
 
-.titsub{
-      background: linear-gradient(60deg, #006666, #660066);
-      /*لترتيب المحتوى داخل النافذة*/
-      display:flex;
-      /*هون حددت حجم الاطار الاولي*/
-      border-radius:15px;
-      margin: 20px auto;
-      padding:15px;
-      width: 80%;
-}
-label{
-   padding:10px 25px;
-   border:2px solid #1ccb7b;
-   border-radius:15px;
-   
+.titsub {
+   border-radius: 20px;
+   background: rgba(255, 255, 255, .05);
+   border: 1px solid rgba(255, 255, 255, .10);
+   /*لترتيب المحتوى داخل النافذة*/
+   display: grid;
+   /*هون حددت حجم الاطار الاولي*/
+   border-radius: 15px;
+   margin: 40px auto;
+   padding: 15px;
+   width: 80%;
+   color: white;
 }
 
-label:hover{
-   background-color:#1ccb7b;
-     transition: background-color .2s ease;
-  cursor: pointer;
+label {
+   margin: 10px auto;
+   width: 20%;
+   padding: 10px 25px;
+   border: 2px;
+   background-color: #003631;
+   border-radius: 15px;
+
 }
 
-.butsty{
-   margin:auto;
-   padding:17px;
-   font-size:20px;
+label:hover {
+   transition: background-color .2s ease;
+   cursor: pointer;
+   background: rgba(0, 0, 0, 0.3);
+
 }
-input{
-   display:none;
+
+
+.butsty {
+   margin-top: 10px auto;
+   padding: 17px;
+   font-size: 20px;
+}
+
+input {
+   display: none;
 }
 
 dt h3 {
    color: #f3ecff;
    margin-bottom: 50px;
-   
+
 }
 
 dl {
@@ -68,38 +77,46 @@ ul {
    margin-top: 40px;
    color: #e6f6ff;
 }
-.sub{
+
+.sub {
    /*جعل المحتوى يختفي من الشاشة*/
-   display:none;
-   background:#0F172A;
-   width: 60%;
+   display: none;
+   background: #2C3440;
+   width: 40%;
    margin: auto;
    border-radius: 15px;
    color: #ffffff;
    position: fixed;
-   top:55%;
+   top: 55%;
    left: 50%;
    transform: translate(-50%, -50%);
-   border:1px solid#006666;
-  
-}
-/*يفتح و يغلق النافذة عن طريق التاكد اذا كان checkbox مضغوط او لا*/
-.titsub input:checked~.sub{
-   display:block;
-}
-.close{
-   color:#1ccb7b;
-   border:2px solid #1ccb7b;
-   /*لجعل زر الاغلاق ضمن الحدود و التحكم بمكانه*/
-   position:absolute;
-   top:15px;
-   right:15px;
-   color:white;
-}
-h3{
-   font-size:30px;
+   border: 1px solid#006666;
+
 }
 
-dd{
-   font-size:20px;
+/*يفتح و يغلق النافذة عن طريق التاكد اذا كان checkbox مضغوط او لا*/
+.titsub input:checked~.sub {
+   display: block;
+}
+
+.close {
+   color: white;
+   border: 2px;
+   background-color: rgba(0, 0, 0, 0.2);
+   /*لجعل زر الاغلاق ضمن الحدود و التحكم بمكانه*/
+   position: absolute;
+   top: 15px;
+   right: 15px;
+   width: 36px;
+   height: 36px;
+   line-height: 36px;
+
+}
+
+h3 {
+   font-size: 30px;
+}
+
+dd {
+   font-size: 20px;
 }
